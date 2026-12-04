@@ -19,7 +19,8 @@ This repository contains five technical articles covering Artificial Intelligenc
 [Read Article 4](https://medium.com/@rajesh.r-29/deep-learning-d76be1bbc480)
 
 ### 5. Modern Web Development
-Coming Soon
+https://medium.com/@rajesh.r-29/machine-learning-explained-how-computers-learn-without-being-explicitly-programmed-dea6bfabfcd6
+
 
 ## Technologies
 
